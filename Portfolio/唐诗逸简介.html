@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>唐诗逸 · 古典舞演员</title>
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Serif+SC:wght@400;600;700;900&family=Noto+Sans+SC:wght@300;400;500;700&display=swap">
+<style>
+  :root {
+    --paper: #f4f6f2;
+    --ink: #26332f;
+    --jade: #2f6b5f;
+    --gold: #b8860b;
+    --line: #d8e0da;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+    background: var(--paper);
+    color: var(--ink);
+    line-height: 1.8;
+  }
+  .hero {
+    position: relative;
+    padding: 88px 24px 72px;
+    text-align: center;
+    background:
+      radial-gradient(circle at 20% 20%, rgba(47,107,95,0.10), transparent 45%),
+      radial-gradient(circle at 80% 30%, rgba(184,134,11,0.10), transparent 45%),
+      var(--paper);
+    border-bottom: 1px solid var(--line);
+    overflow: hidden;
+  }
+  .hero .seal {
+    position: absolute;
+    top: 40px;
+    right: 8%;
+    width: 68px;
+    height: 68px;
+    border: 2px solid var(--jade);
+    color: var(--jade);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "Noto Serif SC", serif;
+    font-weight: 700;
+    font-size: 13px;
+    line-height: 1.3;
+    transform: rotate(8deg);
+    opacity: 0.75;
+    writing-mode: vertical-rl;
+    letter-spacing: 4px;
+  }
+  .hero h1 {
+    font-family: "Noto Serif SC", serif;
+    font-weight: 900;
+    font-size: clamp(44px, 8vw, 72px);
+    letter-spacing: 0.18em;
+    color: var(--ink);
+  }
+  .hero .subtitle {
+    margin-top: 14px;
+    font-size: clamp(15px, 2.5vw, 19px);
+    color: #5d6863;
+    letter-spacing: 0.14em;
+  }
+  .hero .badge-row {
+    margin-top: 22px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+  }
+  .hero .badge-row span {
+    padding: 5px 16px;
+    border: 1px solid var(--jade);
+    border-radius: 999px;
+    color: var(--jade);
+    font-size: 13px;
+    letter-spacing: 0.08em;
+  }
+  .container {
+    max-width: 880px;
+    margin: 0 auto;
+    padding: 0 20px 72px;
+  }
+  section { margin-top: 56px; }
+  h2 {
+    font-family: "Noto Serif SC", serif;
+    font-weight: 700;
+    font-size: 26px;
+    letter-spacing: 0.1em;
+    padding-left: 16px;
+    border-left: 4px solid var(--jade);
+    margin-bottom: 22px;
+  }
+  .intro p { font-size: 16px; color: #35403c; margin-bottom: 12px; }
+  .facts {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 14px;
+  }
+  .fact {
+    background: #fbfdfa;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 16px 18px;
+  }
+  .fact span.k { display: block; font-size: 13px; color: #8a948e; letter-spacing: 0.06em; }
+  .fact span.v { display: block; font-size: 16px; font-weight: 500; margin-top: 6px; }
+  .timeline { position: relative; padding-left: 28px; }
+  .timeline::before {
+    content: "";
+    position: absolute;
+    left: 8px;
+    top: 6px;
+    bottom: 6px;
+    width: 2px;
+    background: var(--line);
+  }
+  .tl-item { position: relative; margin-bottom: 22px; }
+  .tl-item::before {
+    content: "";
+    position: absolute;
+    left: -25px;
+    top: 9px;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: #fbfdfa;
+    border: 3px solid var(--jade);
+  }
+  .tl-item span.year {
+    font-family: "Noto Serif SC", serif;
+    font-weight: 700;
+    color: var(--jade);
+    letter-spacing: 0.05em;
+  }
+  .tl-item span.text { display: block; color: #35403c; }
+  .works {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 14px;
+  }
+  .work {
+    background: #fbfdfa;
+    border: 1px solid var(--line);
+    border-left: 3px solid var(--gold);
+    border-radius: 8px;
+    padding: 14px 18px;
+  }
+  .work span.name { display: block; font-family: "Noto Serif SC", serif; font-weight: 700; font-size: 17px; }
+  .work span.role { display: block; font-size: 14px; color: #7d8982; margin-top: 4px; }
+  .honors { list-style: none; }
+  .honors li {
+    position: relative;
+    padding: 10px 0 10px 22px;
+    border-bottom: 1px dashed var(--line);
+  }
+  .honors li::before {
+    content: "◆";
+    position: absolute;
+    left: 0;
+    color: var(--gold);
+    font-size: 12px;
+    top: 14px;
+  }
+  .honors span { font-size: 15px; color: #35403c; }
+  .honors span.year { color: var(--jade); font-weight: 500; margin-right: 8px; }
+  .source {
+    margin-top: 56px;
+    padding: 16px 18px;
+    background: #e8ede8;
+    border-radius: 8px;
+    font-size: 13px;
+    color: #5d6863;
+  }
+  .source a { color: var(--jade); text-decoration: none; }
+  footer { text-align: center; padding: 24px; color: #8a948e; font-size: 13px; }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="seal">首席<br>舞者</div>
+  <h1>唐诗逸</h1>
+  <div class="subtitle">古典舞演员 · 舞蹈家</div>
+  <div class="badge-row">
+    <span>国家一级演员</span>
+    <span>中国歌剧舞剧院首席</span>
+    <span>古典舞</span>
+  </div>
+</header>
+
+<div class="container">
+
+  <section>
+    <h2>基本资料</h2>
+    <div class="facts">
+      <div class="fact"><span class="k">姓名</span><span class="v">唐诗逸</span></div>
+      <div class="fact"><span class="k">出生</span><span class="v">1990年9月6日</span></div>
+      <div class="fact"><span class="k">籍贯</span><span class="v">湖南永州</span></div>
+      <div class="fact"><span class="k">舞种</span><span class="v">中国古典舞</span></div>
+      <div class="fact"><span class="k">院团</span><span class="v">中国歌剧舞剧院</span></div>
+      <div class="fact"><span class="k">职称</span><span class="v">国家一级演员</span></div>
+      <div class="fact"><span class="k">毕业院校</span><span class="v">北京舞蹈学院（本科）</span></div>
+      <div class="fact"><span class="k">社会职务</span><span class="v">全国青联委员 · 国家艺术基金评审委员</span></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>人物简介</h2>
+    <div class="intro">
+      <p>唐诗逸，1990年9月6日出生于湖南省永州市，本科毕业于北京舞蹈学院，中国歌剧舞剧院青年舞蹈家、首席舞者，国家一级演员，全国青联委员、国家艺术基金评审委员。</p>
+      <p>她6岁开始学舞，2006年考入北京舞蹈学院中国古典舞系，在校期间凭个人舞《碧雨幽兰》获「桃李杯」古典舞少年组金奖。2010年，她因屡获佳绩突破身高限制被中国歌剧舞剧院破例录取，20岁即成为国家级院团的首席舞者。</p>
+      <p>入团后，她主演了《水月洛神》《孔子》《昭君》等多部经典舞剧，屡获中国舞蹈「荷花奖」等重要奖项，并多次代表中国出访海外进行文化交流演出，是中国古典舞新生代的代表人物之一。</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>艺术经历</h2>
+    <div class="timeline">
+      <div class="tl-item"><span class="year">2001</span><span class="text">作品《灯红月白》获湖南省中小学生「独唱、独奏、独舞」比赛一等奖</span></div>
+      <div class="tl-item"><span class="year">2006</span><span class="text">考入北京舞蹈学院古典舞专业；凭《碧雨幽兰》获「桃李杯」古典舞少年组金奖</span></div>
+      <div class="tl-item"><span class="year">2007</span><span class="text">主演首部舞剧《我的牡丹亭》</span></div>
+      <div class="tl-item"><span class="year">2009</span><span class="text">凭《乡愁无边》获「桃李杯」青年组金奖、CCTV全国电视舞蹈大赛银奖</span></div>
+      <div class="tl-item"><span class="year">2010</span><span class="text">进入中国歌剧舞剧院，20岁成为首席舞者；凭《水月洛神》获「荷花奖」特别奖</span></div>
+      <div class="tl-item"><span class="year">2011</span><span class="text">凭《水月洛神》获「荷花奖」舞剧·舞蹈诗比赛个人表演组委会特别奖</span></div>
+      <div class="tl-item"><span class="year">2013</span><span class="text">《舞林争霸》以一票之差获亚军，被评为「阳光舞者」；舞剧《孔子》获国家艺术院团演出季优秀表演奖</span></div>
+      <div class="tl-item"><span class="year">2015</span><span class="text">在中美舞林争霸中获「超级舞者」称号</span></div>
+      <div class="tl-item"><span class="year">2016</span><span class="text">创作并主演舞蹈剧场《唐诗逸舞》</span></div>
+      <div class="tl-item"><span class="year">2018</span><span class="text">凭舞剧《昭君》获上海白玉兰戏剧表演艺术奖主角提名奖</span></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>代表作品</h2>
+    <div class="works">
+      <div class="work"><span class="name">《水月洛神》</span><span class="role">饰 洛神（宓妃）</span></div>
+      <div class="work"><span class="name">《孔子》</span><span class="role">主演</span></div>
+      <div class="work"><span class="name">《昭君》</span><span class="role">饰 王昭君</span></div>
+      <div class="work"><span class="name">《我的牡丹亭》</span><span class="role">主演</span></div>
+      <div class="work"><span class="name">《唐诗逸舞》</span><span class="role">创作 · 主演</span></div>
+      <div class="work"><span class="name">《碧雨幽兰》</span><span class="role">个人舞</span></div>
+      <div class="work"><span class="name">《乡愁无边》</span><span class="role">个人舞</span></div>
+      <div class="work"><span class="name">《灯红月白》</span><span class="role">作品</span></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>主要荣誉</h2>
+    <ul class="honors">
+      <li><span class="year">2006</span><span>「桃李杯」古典舞少年组金奖（《碧雨幽兰》）</span></li>
+      <li><span class="year">2009</span><span>「桃李杯」青年组金奖（《乡愁无边》）</span></li>
+      <li><span class="year">2009</span><span>第五届 CCTV 全国电视舞蹈大赛银奖</span></li>
+      <li><span class="year">2011</span><span>中国舞蹈「荷花奖」个人表演组委会特别奖（《水月洛神》）</span></li>
+      <li><span class="year">2013</span><span>舞剧《孔子》国家艺术院团演出季优秀表演奖</span></li>
+      <li><span class="year">2013</span><span>《舞林争霸》亚军 · 「阳光舞者」</span></li>
+      <li><span class="year">2015</span><span>中美舞林争霸「超级舞者」</span></li>
+      <li><span class="year">2018</span><span>上海白玉兰戏剧表演艺术奖主角提名奖（舞剧《昭君》）</span></li>
+    </ul>
+  </section>
+
+  <div class="source">
+    资料参考来源：
+    <a href="https://m.baike.com/wiki/%E5%94%90%E8%AF%97%E9%80%B8/5285518">抖音百科</a> ·
+    <a href="https://www.1905.com/mdb/star/3185818/details/">1905电影网</a> ·
+    <a href="https://m.maoyan.com/asgard/celebrity/2844233">猫眼电影</a>
+  </div>
+
+</div>
+
+<footer>唐诗逸 · 古典舞演员介绍</footer>
+
+</body>
+</html>
+
+
