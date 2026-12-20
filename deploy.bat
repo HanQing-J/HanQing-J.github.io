@@ -2,8 +2,8 @@
 chcp 65001 >nul
 echo ========================================
 echo   GitHub Pages 部署脚本
-echo   用户名: Kelly0905
-echo   仓库名: Kelly0905.github.io
+echo   用户名: HanQing-J
+echo   仓库名: HanQing-J.github.io
 echo ========================================
 echo.
 
@@ -28,13 +28,13 @@ git commit -m "Initial commit: 个人作品集"
 echo.
 echo [3/4] 添加远程仓库...
 git remote remove origin 2>nul
-git remote add origin https://github.com/Kelly0905/Kelly0905.github.io.git
+git remote add origin https://github.com/HanQing-J/HanQing-J.github.io.git
 
 echo.
 echo [4/4] 推送到 GitHub...
 echo.
 echo 如果提示输入用户名和密码：
-echo   用户名: Kelly0905
+echo   用户名: HanQing-J
 echo   密码: 使用 GitHub Personal Access Token（不是登录密码）
 echo.
 echo 如未配置 Token，请先在 GitHub -^> Settings -^> Developer settings -^> Personal access tokens 生成
@@ -45,11 +45,11 @@ git push -u origin main
 if %errorlevel% neq 0 (
     echo.
     echo [提示] 如果推送失败，可能是因为：
-    echo   1. 仓库 Kelly0905.github.io 还未创建
+    echo   1. 仓库 HanQing-J.github.io 还未创建
     echo   2. 认证信息不正确
     echo.
     echo 请先访问 https://github.com/new 创建仓库:
-    echo   Repository name: Kelly0905.github.io
+    echo   Repository name: HanQing-J.github.io
     echo   选择: Public
     echo   然后回来重新运行此脚本
 )
@@ -57,7 +57,7 @@ if %errorlevel% neq 0 (
 echo.
 echo ========================================
 echo   部署完成！
-echo   访问地址: https://Kelly0905.github.io
+echo   访问地址: https://hanqing-j.github.io
 echo   （等待 1-5 分钟后生效）
 echo ========================================
 pause
